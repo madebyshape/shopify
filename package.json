@@ -11,7 +11,7 @@
     "shopify-pull": "dotenv -e .env -- sh -c 'shopify theme pull -d -n --store=$SHOPIFY_STORE'",
     "theme-check": "shopify theme check",
     "build": "vite build",
-    "dev": "dotenv -e .env -- sh -c 'concurrently \"shopify theme dev --store=$SHOPIFY_STORE\" \"vite build --watch --mode development\"'"
+    "dev": "vite build --watch --mode development"
   },
   "author": "Tom Pickering (@iamtompickering)",
   "authorUrl": "https://madebyshape.co.uk",
